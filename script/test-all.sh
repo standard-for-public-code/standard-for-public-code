@@ -18,4 +18,5 @@ set -e
 ./script/missing-glossary-links.sh
 ./script/check-new-links.sh
 ./script/test-without-link-check.sh
+./script/test-epub.sh
 ./script/test-with-link-check.sh

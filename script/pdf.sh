@@ -167,8 +167,8 @@ if ! pandoc --version ; then
 	echo "        sudo apt install -y pandoc"
 	echo
 else
-	pandoc $JEKYLL_PDF_DIR/standard-print.html \
-		-o standard-for-public-code-$VERSION.epub
+	script/epub.sh "$JEKYLL_PDF_DIR/standard-print.html" \
+		"standard-for-public-code-$VERSION.epub" || exit $?
 	ls -l standard-for-public-code-$VERSION.epub
 fi
 
