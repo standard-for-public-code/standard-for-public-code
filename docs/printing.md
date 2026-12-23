@@ -7,7 +7,8 @@
 
 In addition to Jekyll, generating PDFs relies upon [Weasyprint](https://weasyprint.org/).
 Print versions depend upon [pdfjam](https://github.com/rrthomas/pdfjam).
-[Pandoc](https://pandoc.org/) can be used to transform PDFs into `.epub`.
+[Pandoc](https://pandoc.org/) builds the EPUB from the same print HTML, not from the PDF.
+Links to sections included in the book work offline; links to pages not included in the book open the website.
 
 To generate these kinds of files, the dependencies should be installed, for example:
 

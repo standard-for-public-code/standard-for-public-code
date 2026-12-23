@@ -48,7 +48,7 @@
     <p style="max-width:none">github.com/standard-for-public-code/standard-for-public-code</p>
   </article>
 
-  <article id="section-authors">
+  <article id="section-authors" data-epub-page="/AUTHORS.html">
 
     {% for page in site.pages %}{% if page.name == "AUTHORS.md" %}{{page.content | markdownify}}{% endif%}{% endfor %}
 
@@ -83,19 +83,19 @@
     <img src="/assets/codebase.svg" alt="codebase">
   </figure>
 
-  <article id="section-readers-guide">
+  <article id="section-readers-guide" data-epub-page="/readers-guide.html">
 
     {% for page in site.pages %}{% if page.name == "readers-guide.md" %}{{page.content | markdownify}}{% endif%}{% endfor %}
 
   </article>
 
-  <article id="section-glossary">
+  <article id="section-glossary" data-epub-page="/glossary.html">
 
     {% for page in site.pages %}{% if page.name == "glossary.md" %}{{page.content | markdownify}}{% endif%}{% endfor %}
 
   </article>
 
-  <article id="section-criteria">
+  <article id="section-criteria" data-epub-page="/criteria/index.html">
     <h1>Criteria</h1>
     {% assign sorted = site.pages | sort:"order" %}
     <ol>
@@ -111,12 +111,12 @@
 
   {% assign sorted = site.pages | sort:"order" %}
   {% for page in sorted %}{% if page.dir == "/criteria/" %}{% if page.name != "index.md" %}{% if page.title %}
-    <article id="section-criteria-{{page.name}}">
+    <article id="section-criteria-{{page.name}}" data-epub-page="{{ page.url }}">
       {{page.content | markdownify}}
     </article>{% endif%}
   {% endif%}  {% endif%}{% endfor %}
 
-  <article id="section-contributing">
+  <article id="section-contributing" data-epub-page="/CONTRIBUTING.html">
 
     {% for page in site.pages %}{% if page.name == "CONTRIBUTING.md" %}{{page.content | markdownify}}{% endif%}{% endfor %}
 
@@ -126,7 +126,7 @@
       <img src="/assets/collaborative-development.svg" alt="collaborative-development">
     </figure>
 
-  <article id="section-code-of-conduct">
+  <article id="section-code-of-conduct" data-epub-page="/CODE_OF_CONDUCT.html">
 
     {% for page in site.pages %}{% if page.name == "CODE_OF_CONDUCT.md" %}{{page.content | markdownify}}{% endif%}{% endfor %}
 
@@ -136,7 +136,7 @@
     <img src="/assets/collaboration.svg" alt="collaboration">
   </figure>
 
-  <article id="section-governance">
+  <article id="section-governance" data-epub-page="/GOVERNANCE.html">
 
     {% for page in site.pages %}{% if page.name == "GOVERNANCE.md" %}{{page.content | markdownify}}{% endif%}{% endfor %}
 
@@ -146,13 +146,13 @@
     <img src="/assets/eco-system.svg" alt="ecosystem">
   </figure>
 
-  <article id="section-release-notes">
+  <article id="section-release-notes" data-epub-page="/RELEASE_NOTES.html">
 
     {% for page in site.pages %}{% if page.name == "RELEASE_NOTES.md" %}{{page.content | markdownify}}{% endif%}{% endfor %}
 
   </article>
 
-  <article id="section-license">
+  <article id="section-license" data-epub-page="/LICENSE">
 
     <p>This license is the legal contract that allows anyone to do anything they like with the content in this entire document.</p>
     <h1>CC0 1.0 Universal</h1>
